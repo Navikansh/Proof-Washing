@@ -1,0 +1,64 @@
+# FREE roster: OpenRouter ":free" models only (revised 2026-11-26).
+# The paid roster is kept in translators_paid.toml.
+#
+# Limits on this key: 50 free-model requests per day, reset at 00:00 UTC (05:30 IST).
+# 429s are not retried (each retry costs quota); cached replies cost nothing,
+# so rerunning the same command resumes where it stopped.
+#
+# History: google/gemma-4-31b-it:free returned 429 on every call on 2026-11-26
+# and was replaced by nvidia/nemotron-3-ultra. That leaves two NVIDIA models in
+# xv3, so it covers only two independent vendors; report this as a limitation.
+
+# --- cross-vendor k = 3 ---
+[[translator]]
+name = "baidu-free"
+provider = "openrouter"
+model = "baidu/ernie-5.5-flash-preview:free"
+temperature = 0.0
+
+[[translator]]
+name = "nvidia-free"
+provider = "openrouter"
+model = "nvidia/nemotron-3.5-lightning:free"
+temperature = 0.0
+max_tokens = 6000                            # reasoning; 2000 ran out before the answer
+
+[[translator]]
+name = "nvidia-ultra-free"
+provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+temperature = 0.0
+max_tokens = 6000                            # reasoning model
+
+# --- k = 5 adds two more (only if quota allows) ---
+[[translator]]
+name = "inclusion-free"
+provider = "openrouter"
+model = "inclusionai/ling-3.2-flash:free"    # 429 at test time
+temperature = 0.0
+k5_only = true
+
+[[translator]]
+name = "liquid-free"
+provider = "openrouter"
+model = "liquid/lfm-3-1.7b:free"             # very small (1.7B)
+temperature = 0.0
+k5_only = true
+
+# No mid-tier slot: the largest free model (Nemotron 3 Ultra) is already in xv3.
+
+# --- same-vendor redundancy: one model sampled 3 times at T = 0.7 ---
+[same_vendor]
+provider = "openrouter"
+model = "baidu/ernie-5.5-flash-preview:free"
+temperature = 0.7
+samples = 3
+
+# --- non-translator roles ---
+[judge]
+provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+
+[fidelity_checker]
+provider = "openrouter"
+model = "baidu/ernie-5.5-flash-preview:free"

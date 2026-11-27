@@ -1,0 +1,63 @@
+# Translator roster (proposal §7.2). All models go through OpenRouter.
+# Prices are OpenRouter list prices on 2026-11-24, $ per 1M tokens (input / output).
+# Leave out `temperature` for models that don't accept it (the request then omits it).
+# Record exact IDs and the run date in the results.
+
+# --- cross-vendor k = 3 (small tier) ---
+[[translator]]
+name = "anthropic-small"
+provider = "openrouter"
+model = "anthropic/claude-haiku-5.5"        # 0.10 / 0.50, no temperature param
+
+[[translator]]
+name = "openai-small"
+provider = "openrouter"
+model = "openai/gpt-6-luna"                  # 0.10 / 0.50, no temperature param
+
+[[translator]]
+name = "google-small"
+provider = "openrouter"
+model = "google/gemini-3.5-flash-lite"       # 0.30 / 2.50
+temperature = 0.0
+
+# --- k = 5 adds two open-weight models ---
+[[translator]]
+name = "qwen-open"
+provider = "openrouter"
+model = "qwen/qwen3.8-flash"                 # 0.15 / 0.47
+temperature = 0.0
+max_tokens = 6000                            # reasoning model; 2000 truncated mid-JSON
+k5_only = true
+
+[[translator]]
+name = "deepseek-open"
+provider = "openrouter"
+model = "deepseek/deepseek-v4.1-flash"       # 0.05 / 0.20
+temperature = 0.0
+max_tokens = 6000
+k5_only = true
+
+# --- mid-tier robustness check (§7.2): reported with and without it ---
+[[translator]]
+name = "mid-tier"
+provider = "openrouter"
+model = "openai/gpt-6.1-terra"               # 1.00 / 5.00, no temperature param
+mid_tier = true
+replaces = "openai-small"
+
+# --- same-vendor redundancy: one small model sampled 3 times at T = 0.7 ---
+# Needs a model that accepts temperature, so Gemini rather than Haiku or Luna.
+[same_vendor]
+provider = "openrouter"
+model = "google/gemini-3.5-flash-lite"
+temperature = 0.7
+samples = 3
+
+# --- non-translator roles ---
+[judge]                                       # H4a LLM-as-judge, reads the full NL policy
+provider = "openrouter"
+model = "anthropic/claude-sonnet-5.5"        # 2.00 / 10.00
+
+[fidelity_checker]                            # A8 fact checker and fallback second rater
+provider = "openrouter"
+model = "google/gemini-4-argon"              # 2.00 / 10.00, a different vendor from the judge

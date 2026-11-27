@@ -1,0 +1,108 @@
+{
+  "policy": "loan",
+  "enums": {
+    "EmploymentType": ["SALARIED", "SELF_EMPLOYED", "UNEMPLOYED", "RETIRED", "STUDENT"]
+  },
+  "variables": [
+    {
+      "name": "applicantAge", "type": "Int", "min": 0, "max": 120,
+      "thin": "Applicant's age in completed years.",
+      "rich": "The applicant's age in completed years at the time of application. Also called age, how old the applicant is, years old. If a date of birth is given, compute completed years as of today. Covers every reference to the applicant's age."
+    },
+    {
+      "name": "employmentType", "type": "EmploymentType",
+      "thin": "Applicant's employment type.",
+      "rich": "The applicant's type of employment. SALARIED: employed by a company or organisation and paid a salary (also: job, service, working at a company, on payroll, employee). SELF_EMPLOYED: runs own business or practice, freelancer, consultant, proprietor. UNEMPLOYED: not currently working. RETIRED: retired, pensioner. STUDENT: studying, not yet working."
+    },
+    {
+      "name": "isIndianResident", "type": "Bool",
+      "thin": "True if the applicant is a resident of India.",
+      "rich": "True if the applicant is a resident of India. Also: lives in India, Indian resident, resident Indian. False for non-resident Indians (NRI) living abroad."
+    },
+    {
+      "name": "hasValidPAN", "type": "Bool",
+      "thin": "True if the applicant holds a valid PAN.",
+      "rich": "True if the applicant holds a valid Permanent Account Number (PAN) card. Also: has PAN, PAN card, PAN number, PAN linked."
+    },
+    {
+      "name": "applicantNetMonthlyIncome", "type": "Int", "min": 0,
+      "thin": "Applicant's own net (in-hand) monthly income in rupees.",
+      "rich": "The applicant's net monthly income in Indian rupees. Also called take-home pay, in-hand salary, net salary, monthly salary credited, or income after tax and deductions. Convert annual amounts by dividing by 12. 1 lakh (L) = 100000; 1 crore = 10000000; 'k' or 'thousand' = 1000. Use this variable for any statement about how much the applicant earns or brings in per month."
+    },
+    {
+      "name": "tenureMonthsCurrentEmployer", "type": "Int", "min": 0,
+      "thin": "Months of continuous employment with the current employer.",
+      "rich": "The number of months the applicant has worked continuously for their current employer. Also called tenure, length of service, time in current job, months with the company, how long they have been with the employer. Convert years to months by multiplying by 12. This variable covers every reference to how long the applicant has been with their employer."
+    },
+    {
+      "name": "totalWorkExperienceMonths", "type": "Int", "min": 0,
+      "thin": "Total months of work experience across all employers.",
+      "rich": "The applicant's total work experience in months, across all employers. Also called total experience, overall experience, years of work, career length. Convert years to months by multiplying by 12."
+    },
+    {
+      "name": "creditScore", "type": "Int", "min": 300, "max": 900,
+      "thin": "Applicant's credit score (300 to 900).",
+      "rich": "The applicant's credit score on the 300 to 900 scale. Also called CIBIL score, credit rating, bureau score, credit report score."
+    },
+    {
+      "name": "hasDefaultLast24Months", "type": "Bool",
+      "thin": "True if the applicant defaulted on a loan or credit card in the last 24 months.",
+      "rich": "True if the applicant has had any loan or credit-card default in the last 24 months (two years). Also: missed EMIs that went into default, written-off account, overdue account reported as default, bounced loan. Covers every reference to the applicant's recent repayment defaults."
+    },
+    {
+      "name": "existingMonthlyEMI", "type": "Int", "min": 0,
+      "thin": "Total of the applicant's existing monthly EMIs in rupees.",
+      "rich": "The total of the applicant's existing monthly loan repayments in rupees, before the proposed loan. Also called current EMIs, existing EMIs, ongoing loan instalments, monthly obligations, car loan or home loan EMI. Zero if the applicant has no existing loans. 'k' = 1000; 1 lakh = 100000."
+    },
+    {
+      "name": "proposedMonthlyEMI", "type": "Int", "min": 0,
+      "thin": "Monthly EMI of the proposed loan in rupees.",
+      "rich": "The monthly instalment (EMI) of the personal loan being applied for, in rupees. Also called new EMI, the EMI for this loan, monthly repayment on the new loan. 'k' = 1000; 1 lakh = 100000."
+    },
+    {
+      "name": "requestedLoanAmount", "type": "Int", "min": 0,
+      "thin": "Requested loan amount in rupees.",
+      "rich": "The personal loan amount the applicant is requesting, in rupees. Also called loan amount, how much they want to borrow, principal. 1 lakh (L) = 100000; 1 crore = 10000000; 'k' = 1000."
+    },
+    {
+      "name": "requestedLoanTenureMonths", "type": "Int", "min": 0,
+      "thin": "Requested loan tenure in months.",
+      "rich": "The repayment period of the requested loan in months. Also called loan tenure, loan term, repayment period, duration of the loan. Convert years to months by multiplying by 12."
+    },
+    {
+      "name": "meetsAgeRequirement", "type": "Bool",
+      "thin": "True if the applicant meets the age requirement.",
+      "rich": "True if the applicant satisfies the policy's age requirement, including the age limit at the end of the loan tenure. Also: age criteria met, right age, within the age limit."
+    },
+    {
+      "name": "meetsEmploymentRequirement", "type": "Bool",
+      "thin": "True if the applicant meets the employment requirement.",
+      "rich": "True if the applicant satisfies the policy's employment requirement (employment type, tenure with current employer, total experience). Also: employment criteria met, job requirement satisfied, enough work experience."
+    },
+    {
+      "name": "meetsIncomeRequirement", "type": "Bool",
+      "thin": "True if the applicant meets the income requirement.",
+      "rich": "True if the applicant satisfies the policy's minimum income requirement. Also: earns enough, income criteria met, salary is sufficient, meets the income threshold."
+    },
+    {
+      "name": "meetsCreditRequirement", "type": "Bool",
+      "thin": "True if the applicant meets the credit requirement.",
+      "rich": "True if the applicant satisfies the policy's credit requirement (credit score and default history). Also: good credit, credit criteria met, clean credit history."
+    },
+    {
+      "name": "meetsObligationRequirement", "type": "Bool",
+      "thin": "True if the applicant meets the fixed-obligation (FOIR) requirement.",
+      "rich": "True if the applicant's existing EMIs plus the new EMI are within the policy's fixed-obligation-to-income limit (FOIR). Also: EMIs are affordable, obligations within limit, FOIR criteria met."
+    },
+    {
+      "name": "meetsLoanLimits", "type": "Bool",
+      "thin": "True if the requested amount and tenure are within the policy limits.",
+      "rich": "True if the requested loan amount and tenure are within the policy's limits, including the cap relative to income. Also: loan amount allowed, within the loan limit, tenure allowed."
+    },
+    {
+      "name": "isEligible", "type": "Bool",
+      "thin": "True if the applicant is eligible for the ExampleBank personal loan.",
+      "rich": "True if the applicant is eligible for the ExampleBank personal loan. Also: qualifies, is approved, can get the loan, meets the requirements, eligible to apply, loan can be sanctioned."
+    }
+  ]
+}

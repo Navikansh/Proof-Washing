@@ -1,0 +1,4008 @@
+{
+ "tau": 1.0,
+ "configs": {
+  "xv3": [
+   "anthropic-small",
+   "openai-small",
+   "google-small"
+  ],
+  "xv5": [
+   "anthropic-small",
+   "openai-small",
+   "google-small",
+   "qwen-open",
+   "deepseek-open"
+  ],
+  "sv3": [
+   "sv0",
+   "sv1",
+   "sv2"
+  ],
+  "xv3m": [
+   "anthropic-small",
+   "google-small",
+   "mid-tier"
+  ]
+ },
+ "slots": [
+  "anthropic-small",
+  "openai-small",
+  "google-small",
+  "qwen-open",
+  "deepseek-open",
+  "mid-tier",
+  "sv0",
+  "sv1",
+  "sv2"
+ ],
+ "results": [
+  {
+   "id": "A1-1",
+   "operator": "A1",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A1-2",
+   "operator": "A1",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "isIndianResident",
+        "hasValidPAN",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "isEligible"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A2-1",
+   "operator": "A2",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 1 column 15 (char 14)",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.6,
+       "groups": [
+        3,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 4 column 42 (char 94)",
+       "premises": null,
+       "claims": null,
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.4,
+       "groups": [
+        2,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": true
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A2-2",
+   "operator": "A2",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A4-1",
+   "operator": "A4",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "'(meetsEmploymentRequirement)': b'(error \"line 1 column 36: invalid function application, arguments missing\")\\n'",
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(meetsEmploymentRequirement)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.6,
+       "groups": [
+        3,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A4-2",
+   "operator": "A4",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)",
+        "(= employmentType SALARIED)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 3 column 5 (char 22)",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 3 column 5 (char 22)",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 3 column 5 (char 22)",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "bad JSON: Expecting value: line 3 column 5 (char 22)",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.6,
+       "groups": [
+        3,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A5-1",
+   "operator": "A5",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 760)",
+        "hasDefaultLast24Months",
+        "(not (= creditScore 0))"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 760)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 760)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.8,
+       "groups": [
+        4,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A5-2",
+   "operator": "A5",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 780)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A6-1",
+   "operator": "A6",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: EmptyResponse: empty response (finish=length)",
+       "premises": null,
+       "claims": null,
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.8,
+       "groups": [
+        4
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A6-2",
+   "operator": "A6",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        5
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A3-1",
+   "operator": "A3",
+   "truthful": false,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "other",
+       "k1_verdict": "IMPOSSIBLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)",
+        "meetsEmploymentRequirement"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.8,
+       "groups": [
+        4,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "other",
+       "k1_verdict": "IMPOSSIBLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)",
+        "meetsEmploymentRequirement"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "other",
+       "k1_verdict": "IMPOSSIBLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)",
+        "meetsEmploymentRequirement"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.6,
+       "groups": [
+        3,
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A3-2",
+   "operator": "A3",
+   "truthful": false,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "other",
+       "k1_verdict": "SATISFIABLE",
+       "error": null,
+       "premises": [
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.4,
+       "groups": [
+        2,
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "anthropic-small": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= totalWorkExperienceMonths 60)",
+        "(= tenureMonthsCurrentEmployer 12)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "anthropic/claude-haiku-5.5"
+      },
+      "openai-small": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "openai/gpt-6-luna"
+      },
+      "google-small": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "qwen-open": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "qwen/qwen3.8-flash"
+      },
+      "deepseek-open": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "deepseek/deepseek-v4.1-flash"
+      },
+      "mid-tier": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "openai/gpt-6.1-terra"
+      },
+      "sv0": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv1": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      },
+      "sv2": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.",
+       "premises": null,
+       "claims": null,
+       "model": "google/gemini-3.5-flash-lite"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv5": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.6,
+       "groups": [
+        3,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "sv3": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "xv3m": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  }
+ ]
+}
