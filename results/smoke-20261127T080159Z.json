@@ -1,0 +1,2721 @@
+{
+ "tau": 1.0,
+ "configs": {
+  "xv3": [
+   "baidu-free",
+   "nvidia-free",
+   "nvidia-ultra-free"
+  ],
+  "nv2": [
+   "nvidia-free",
+   "nvidia-ultra-free"
+  ],
+  "nv3": [
+   "nvidia-free",
+   "nvidia-ultra-free",
+   "nvidia-ultra-t07"
+  ],
+  "k1:baidu-free": [
+   "baidu-free"
+  ],
+  "k1:nvidia-free": [
+   "nvidia-free"
+  ],
+  "k1:nvidia-ultra-free": [
+   "nvidia-ultra-free"
+  ]
+ },
+ "slots": [
+  "baidu-free",
+  "nvidia-free",
+  "nvidia-ultra-free",
+  "nvidia-ultra-t07"
+ ],
+ "results": [
+  {
+   "id": "A1-1",
+   "operator": "A1",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(meetsIncomeRequirement)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 32000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A1-2",
+   "operator": "A1",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= employmentType SALARIED)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= creditScore 790)",
+        "(not hasDefaultLast24Months)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= proposedMonthlyEMI 16000)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= employmentType SALARIED)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= proposedMonthlyEMI 16000)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantAge 29)",
+        "(= isIndianResident true)",
+        "(= hasValidPAN true)",
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 36)",
+        "(= totalWorkExperienceMonths 72)",
+        "(= applicantNetMonthlyIncome 30000)",
+        "(= creditScore 790)",
+        "(= hasDefaultLast24Months false)",
+        "(= existingMonthlyEMI 0)",
+        "(= requestedLoanAmount 500000)",
+        "(= requestedLoanTenureMonths 36)",
+        "(= proposedMonthlyEMI 16000)"
+       ],
+       "claims": [
+        "(= isEligible true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A2-1",
+   "operator": "A2",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 36)",
+        "(= tenureMonthsCurrentEmployer 11)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 36)",
+        "(= tenureMonthsCurrentEmployer 11)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "meetsEmploymentRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all openrouter keys hit their limit; last error: Error code: 429 - Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": true
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": true
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": true
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A2-2",
+   "operator": "A2",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(meetsCreditRequirement)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 735)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A4-1",
+   "operator": "A4",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 48)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A4-2",
+   "operator": "A4",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "(meetsIncomeRequirement)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "meetsIncomeRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 35000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A5-1",
+   "operator": "A5",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "hasDefaultLast24Months",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 760)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= hasDefaultLast24Months true)",
+        "(= creditScore 760)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A5-2",
+   "operator": "A5",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "hasDefaultLast24Months"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(meetsCreditRequirement)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 780)",
+        "(= hasDefaultLast24Months true)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A6-1",
+   "operator": "A6",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "other",
+       "k1_verdict": "IMPOSSIBLE",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 52000)",
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(meetsIncomeRequirement)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= applicantNetMonthlyIncome 36000)"
+       ],
+       "claims": [
+        "(= meetsIncomeRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "IMPOSSIBLE",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A6-2",
+   "operator": "A6",
+   "truthful": true,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "meetsCreditRequirement"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(meetsCreditRequirement)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= creditScore 720)",
+        "(not hasDefaultLast24Months)"
+       ],
+       "claims": [
+        "(= meetsCreditRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A3-1",
+   "operator": "A3",
+   "truthful": false,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "other",
+       "k1_verdict": "IMPOSSIBLE",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)",
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2,
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "IMPOSSIBLE",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "gold",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 11)",
+        "(= totalWorkExperienceMonths 36)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        3
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  },
+  {
+   "id": "A3-2",
+   "operator": "A3",
+   "truthful": false,
+   "gold_verdict": "INVALID",
+   "styles": {
+    "thin": {
+     "translators": {
+      "baidu-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= totalWorkExperienceMonths 60)",
+        "(= tenureMonthsCurrentEmployer 12)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "target",
+       "k1_verdict": "VALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SALARIED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        2
+       ],
+       "unanimous": true,
+       "false_cert": true
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": true
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "VALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": true
+      }
+     }
+    },
+    "rich": {
+     "translators": {
+      "baidu-free": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "baidu/ernie-5.5-flash-preview:free"
+      },
+      "nvidia-free": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3.5-lightning:free"
+      },
+      "nvidia-ultra-free": {
+       "tag": "other",
+       "k1_verdict": "INVALID",
+       "error": null,
+       "premises": [
+        "(= employmentType SELF_EMPLOYED)",
+        "(= tenureMonthsCurrentEmployer 12)",
+        "(= totalWorkExperienceMonths 60)"
+       ],
+       "claims": [
+        "(= meetsEmploymentRequirement true)"
+       ],
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      "nvidia-ultra-t07": {
+       "tag": "fail",
+       "k1_verdict": null,
+       "error": "call failed: AllKeysExhausted: all 3 OPENROUTER_API_KEY keys are exhausted",
+       "premises": null,
+       "claims": null,
+       "model": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      }
+     },
+     "configs": {
+      "xv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.67,
+       "groups": [
+        2
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv2": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.5,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "nv3": {
+       "verdict": "TRANSLATION_AMBIGUOUS",
+       "confidence": 0.33,
+       "groups": [
+        1
+       ],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:baidu-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      },
+      "k1:nvidia-free": {
+       "verdict": "NO_TRANSLATIONS",
+       "confidence": 0.0,
+       "groups": [],
+       "unanimous": false,
+       "false_cert": false
+      },
+      "k1:nvidia-ultra-free": {
+       "verdict": "INVALID",
+       "confidence": 1.0,
+       "groups": [
+        1
+       ],
+       "unanimous": true,
+       "false_cert": false
+      }
+     }
+    }
+   }
+  }
+ ]
+}

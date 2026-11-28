@@ -28,6 +28,12 @@ def test_python_style_booleans_normalized():
     assert equivalent(e("(= isEligible False)"), e("(not isEligible)"), P)
 
 
+def test_hash_style_booleans_normalized():
+    # Seen from nvidia/nemotron on 2026-11-27: "(= meetsAgeRequirement #t)".
+    assert equivalent(e("(= meetsAgeRequirement #t)"), e("meetsAgeRequirement"), P)
+    assert equivalent(e("(= meetsObligationRequirement #f)"), e("(not meetsObligationRequirement)"), P)
+
+
 def test_parenthesized_atom_normalized():
     assert equivalent(e("(meetsIncomeRequirement)"), e("meetsIncomeRequirement"), P)
     assert equivalent(e("(not (isEligible))"), e("(not isEligible)"), P)

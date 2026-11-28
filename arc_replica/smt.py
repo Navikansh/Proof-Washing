@@ -17,6 +17,7 @@ _FORBIDDEN = re.compile(
 
 
 _PY_BOOL = re.compile(r"(?<![\w.])(True|False)(?![\w.])")
+_HASH_BOOL = re.compile(r"(?<![\w#])#([tf])(?![\w])")
 _PAREN_ATOM = re.compile(r"\(\s*([A-Za-z_][\w.]*)\s*\)")
 
 
@@ -53,6 +54,8 @@ def parse_expr(text: str, policy: Policy) -> z3.BoolRef:
         raise ParseError(f"forbidden command in expression: {text!r}")
     # Lenient on one unambiguous quirk: Python-style True/False for SMT-LIB true/false.
     text = _PY_BOOL.sub(lambda m: m.group(0).lower(), text)
+    # And Scheme/SMT-LIB-v1-style #t/#f, which some models emit for true/false.
+    text = _HASH_BOOL.sub(lambda m: "true" if m.group(1) == "t" else "false", text)
     # And a bare variable wrapped in parentheses, e.g. "(meetsIncomeRequirement)".
     text = _PAREN_ATOM.sub(r"\1", text)
     try:

@@ -47,6 +47,20 @@ k5_only = true
 
 # No mid-tier slot: the largest free model (Nemotron 3 Ultra) is already in xv3.
 
+# --- same-vendor NVIDIA sets (vendor diversity vs. agreement, added 2026-11-27) ---
+# Third NVIDIA draw: Nemotron Ultra again at T = 0.7 (the more reliable NVIDIA model).
+[[translator]]
+name = "nvidia-ultra-t07"
+provider = "openrouter"
+model = "nvidia/nemotron-3-ultra-550b-a55b:free"
+temperature = 0.7
+max_tokens = 6000
+extra_only = true                            # used only by the extra configs below
+
+[extra_configs]
+nv2 = ["nvidia-free", "nvidia-ultra-free"]                      # needs no new calls
+nv3 = ["nvidia-free", "nvidia-ultra-free", "nvidia-ultra-t07"]
+
 # --- same-vendor redundancy: one model sampled 3 times at T = 0.7 ---
 [same_vendor]
 provider = "openrouter"

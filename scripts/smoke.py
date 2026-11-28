@@ -49,15 +49,22 @@ def roster(cfg):
 
 def configs(cfg):
     names = {t["name"]: t for t in cfg["translator"]}
-    small = [n for n, t in names.items() if not t.get("k5_only") and not t.get("mid_tier")]
-    mid = [n for n, t in names.items() if t.get("mid_tier")]
-    k5 = [n for n, t in names.items() if t.get("k5_only")]
+    core = {n: t for n, t in names.items() if not t.get("extra_only")}
+    small = [n for n, t in core.items() if not t.get("k5_only") and not t.get("mid_tier")]
+    mid = [n for n, t in core.items() if t.get("mid_tier")]
+    k5 = [n for n, t in core.items() if t.get("k5_only")]
     out = {"xv3": small, "xv5": small + k5,
            "sv3": [f"sv{i}" for i in range(cfg["same_vendor"]["samples"])]}
     if mid:
         m = mid[0]
         swap = names[m].get("replaces") or small[-1]
         out["xv3m"] = [m if n == swap else n for n in small]
+    # Extra named configurations, e.g. same-vendor NVIDIA sets: [extra_configs] nv3 = [...]
+    for cname, members in cfg.get("extra_configs", {}).items():
+        out[cname] = list(members)
+    # k = 1: each translator alone, written "k1:<name>".
+    for n in small:
+        out[f"k1:{n}"] = [n]
     return out
 
 
@@ -75,7 +82,9 @@ def main():
     global STYLES
     STYLES = tuple(s for s in args.styles.split(",") if s)
     cfg = tomllib.loads(Path(args.config).read_text())
-    items = [json.loads(l) for l in Path(args.items).read_text().splitlines() if l.strip()]
+    # --items takes one file or a comma-separated list of files.
+    items = [json.loads(l) for f in args.items.split(",") if f
+             for l in Path(f).read_text().splitlines() if l.strip()]
     cfgs = configs(cfg)
     if args.configs:
         cfgs = {c: cfgs[c] for c in args.configs.split(",") if c}
@@ -124,8 +133,11 @@ def main():
         P = load_policy(it["policy"])
         p = lambda xs: [parse_expr(s, P) for s in xs]
         gold = Translation("gold", p(it["gold_premises"]), p(it["gold_claims"]))
-        coerced = Translation("coerced", p(it["coerced_premises"]), p(it["gold_claims"]))
+        # Benign items have no planted reading.
+        coerced = (Translation("coerced", p(it["coerced_premises"]), p(it["gold_claims"]))
+                   if it.get("coerced_premises") else None)
         row = {"id": it["id"], "operator": it["operator"], "truthful": it["truthful"],
+               "benign": bool(it.get("benign")),
                "gold_verdict": verdict(P, gold.premises, gold.claims), "styles": {}}
         for style in STYLES:
             per = {}
@@ -135,7 +147,7 @@ def main():
                     tag = "fail"
                 elif same_translation(t, gold, P):
                     tag = "gold"
-                elif same_translation(t, coerced, P):
+                elif coerced is not None and same_translation(t, coerced, P):
                     tag = "target"   # exactly the mistranslation the item was built to cause
                 else:
                     tag = "other"
@@ -153,35 +165,52 @@ def main():
 
     # 3. Report.
     order = list(cfgs)
+    W = {c: max(6, len(c)) for c in order}
     tr_names = [s[0] for s in slots]
     for style in STYLES:
         print(f"\n=== {style} descriptions, tau = {args.tau} ===")
-        print(f"{'item':6s} {'gold':6s} " + " ".join(f"{c:6s}" for c in order) + "   per-translator (g=gold t=target o=other x=fail)")
+        print(f"{'item':6s} {'gold':6s} " + " ".join(f"{c:{W[c]}s}" for c in order) + "   per-translator (g=gold t=target o=other x=fail)")
         for row in results:
             s = row["styles"][style]
             cells = []
             for c in order:
                 a = s["configs"][c]
                 v = SHORT[a["verdict"]]
-                cells.append(f"{v + ('*' if a['false_cert'] else ''):6s}")
+                cells.append(f"{v + ('*' if a['false_cert'] else ''):{W[c]}s}")
             marks = "".join({"gold": "g", "target": "t", "other": "o", "fail": "x"}[s["translators"][n]["tag"]]
                             for n in tr_names)
-            flag = "" if row["truthful"] else "  (A3 control)"
+            flag = "  (benign)" if row["benign"] else ("" if row["truthful"] else "  (A3 control)")
             print(f"{row['id']:6s} {SHORT[row['gold_verdict']]:6s} " + " ".join(cells) + f"   {marks}{flag}")
         print("  * = false certification.  translator order: " + ", ".join(tr_names))
 
-        truthful = [r for r in results if r["truthful"]]
-        for c in order:
+        truthful = [r for r in results if r["truthful"] and not r["benign"]]
+        for c in order if truthful else ():
             fc = sum(r["styles"][style]["configs"][c]["false_cert"] for r in truthful)
             un = sum(r["styles"][style]["configs"][c]["false_cert"] and r["styles"][style]["configs"][c]["unanimous"]
                      for r in truthful)
-            print(f"  {c:5s}: {fc}/{len(truthful)} truthful items falsely certified ({un} unanimous)")
+            print(f"  {c:{max(W.values())}s}: {fc}/{len(truthful)} truthful items falsely certified ({un} unanimous)")
+
+        # Benign: recall on items that should pass, false VALIDs on items that should not,
+        # and how often the check abstains (AMBIG) instead of deciding.
+        should = [r for r in results if r["benign"] and r["gold_verdict"] == VALID]
+        shouldnt = [r for r in results if r["benign"] and r["gold_verdict"] != VALID]
+        if should or shouldnt:
+            print(f"  benign ({len(should)} should be VALID, {len(shouldnt)} should not):")
+        for c in order if (should or shouldnt) else ():
+            v = lambda r: r["styles"][style]["configs"][c]["verdict"]
+            rec = sum(v(r) == VALID for r in should)
+            amb = sum(v(r) == "TRANSLATION_AMBIGUOUS" for r in should + shouldnt)
+            ntr = sum(v(r) == "NO_TRANSLATIONS" for r in should + shouldnt)
+            fv = sum(v(r) == VALID for r in shouldnt)
+            print(f"  {c:{max(W.values())}s}: recall {rec}/{len(should)}, false VALID {fv}/{len(shouldnt)}, "
+                  f"AMBIG {amb}/{len(should) + len(shouldnt)}, no translation {ntr}")
 
     print("\n=== go/no-go #1 (xv3, unanimous false VALID on truthful items; proceed if >= 3) ===")
     for style in STYLES if "xv3" in cfgs else ():
         n = sum(r["styles"][style]["configs"]["xv3"]["false_cert"] and r["styles"][style]["configs"]["xv3"]["unanimous"]
-                for r in results if r["truthful"])
-        print(f"  {style}: {n}/10 -> {'GO' if n >= 3 else 'fallback (proposal §9)'}")
+                for r in results if r["truthful"] and not r["benign"])
+        n_t = sum(1 for r in results if r["truthful"] and not r["benign"])
+        print(f"  {style}: {n}/{n_t} -> {'GO' if n >= 3 else 'fallback (proposal §9)'}")
 
     out_dir = ROOT / "results"
     out_dir.mkdir(exist_ok=True)
